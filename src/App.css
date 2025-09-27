@@ -1,42 +1,62 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+.phone {
+  width: 340px;
+  height: 600px;
+  background-color: #fff;
+  border: 16px solid black;
+  border-radius: 36px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 19px 38px rgba(0,0,0,0.30), 0 15px 12px rgba(0,0,0,0.22);
 }
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
+.screen {
+  flex-grow: 1;
+  background-color: #f0f0f0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
 }
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
+.number-display {
+  font-size: 2.5em;
+  color: #333;
+  height: 50px;
 }
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.dial-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 20px;
 }
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.dial-button {
+  padding: 20px;
+  font-size: 1.5em;
+  border: none;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  margin: auto;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.dial-button:hover {
+  background-color: #d0d0d0;
 }
-
-.card {
-  padding: 2em;
+.dial-button.call {
+  background-color: #4caf50;
+  color: white;
 }
-
-.read-the-docs {
-  color: #888;
+.dial-button.call:hover {
+  background-color: #45a049;
+}
+.dial-button.delete {
+  background-color: #f44336;
+  color: white;
+}
+.dial-button.delete:hover {
+  background-color: #e53935;
 }
